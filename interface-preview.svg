@@ -20,17 +20,19 @@
     <text x="946" y="94" fill="#0f172a" font-family="Segoe UI,Arial" font-size="17">العربية</text>
     <text x="30" y="132" fill="#64748b" font-family="Segoe UI,Arial" font-size="16">Add accounts once, then switch without repeated sign-in.</text>
     <text x="30" y="174" fill="#0f172a" font-family="Segoe UI,Arial" font-size="18" font-weight="700">Saved Accounts</text>
-    <rect x="30" y="190" width="620" height="225" rx="6" fill="#fff" stroke="#cbd5e1"/>
+    <rect x="30" y="190" width="620" height="248" rx="6" fill="#fff" stroke="#cbd5e1"/>
     <rect x="42" y="205" width="596" height="44" rx="6" fill="#059669"/>
     <text x="60" y="233" fill="#fff" font-family="Segoe UI,Arial" font-size="17">personal</text>
-    <text x="60" y="281" fill="#334155" font-family="Segoe UI,Arial" font-size="17">work-account</text>
+    <text x="60" y="281" fill="#334155" font-family="Segoe UI,Arial" font-size="17">Antigravity - work-account</text>
     <text x="60" y="329" fill="#334155" font-family="Segoe UI,Arial" font-size="17">study</text>
-    <g font-family="Segoe UI,Arial" font-size="16" text-anchor="middle">
-      <rect x="690" y="190" width="335" height="42" rx="6" fill="#047857"/><text x="858" y="217" fill="#fff">Launch Selected Account</text>
-      <rect x="690" y="244" width="335" height="42" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="858" y="271" fill="#0f172a">Add New Account</text>
-      <rect x="690" y="298" width="335" height="42" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="858" y="325" fill="#0f172a">Create Account Shortcut</text>
-      <rect x="690" y="352" width="335" height="42" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="858" y="379" fill="#0f172a">Install on This Computer</text>
+    <g font-family="Segoe UI,Arial" font-size="15" text-anchor="middle">
+      <rect x="690" y="190" width="335" height="35" rx="6" fill="#047857"/><text x="858" y="213" fill="#fff">Launch Selected Account</text>
+      <rect x="690" y="233" width="335" height="35" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="858" y="256" fill="#0f172a">Save Current Account</text>
+      <rect x="690" y="276" width="335" height="35" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="858" y="299" fill="#0f172a">Add New Account</text>
+      <rect x="690" y="319" width="335" height="35" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="858" y="342" fill="#0f172a">Rename</text>
+      <rect x="690" y="362" width="335" height="35" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="858" y="385" fill="#0f172a">Create Account Shortcut</text>
+      <rect x="690" y="405" width="335" height="35" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="858" y="428" fill="#0f172a">Install on This Computer</text>
     </g>
-    <text x="30" y="454" fill="#475569" font-family="Segoe UI,Arial" font-size="16">Saved accounts: 3</text>
+    <text x="30" y="468" fill="#475569" font-family="Segoe UI,Arial" font-size="16">Saved accounts: 3</text>
   </g>
 </svg>
